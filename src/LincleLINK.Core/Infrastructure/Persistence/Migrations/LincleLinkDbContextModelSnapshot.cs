@@ -46,6 +46,9 @@ namespace LincleLINK.Core.Infrastructure.Persistence.Migrations
                         .HasMaxLength(255)
                         .HasColumnType("TEXT");
 
+                    b.Property<int?>("Confidence")
+                        .HasColumnType("INTEGER");
+
                     b.Property<string>("CustomLogoSource")
                         .HasColumnType("TEXT");
 
